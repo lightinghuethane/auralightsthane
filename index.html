@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aura Hardware & Lights | Thane West</title>
+<meta name="claude:search" content="Website for Aura Hardware & Lights, a lighting, switches and fans showroom in Manpada, Thane West. Visitors try a colour temperature dial, pick lights by room, estimate lumens and name plate prices, browse brand catalogues and enquire on WhatsApp. Deep blue and amber lamp-glow look; similar to a modern lighting store site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Lighting, switches and fans from leading brands at Aura Hardware & Lights, Manpada, Thane West.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1E6D2;--surf:#FBF6EA;--ink:#3A2E22;--mute:#6F5E48;--line:#DECFB3;--brass:#8C5A17;--glow:#A8651C;--night:#E7D8BC;--on-night:#3A2E22;--btn:#3A2E22;--btn-ink:#FBF6EA;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1F1810;--surf:#2A2118;--ink:#F3E9D6;--mute:#C4B396;--line:#43362A;--brass:#F0B35A;--glow:#B87525;--night:#2E241A;--on-night:#F3E9D6;--btn:#E9D6AE;--btn-ink:#2A2118}}
+:root[data-theme="dark"]{--bg:#1F1810;--surf:#2A2118;--ink:#F3E9D6;--mute:#C4B396;--line:#43362A;--brass:#F0B35A;--glow:#B87525;--night:#2E241A;--on-night:#F3E9D6;--btn:#E9D6AE;--btn-ink:#2A2118}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque','Instrument Sans',sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,5vw,44px);margin-bottom:12px}h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 12px}a{color:inherit}
+:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.lead{color:var(--mute);max-width:60ch;margin-bottom:28px}
+header{position:sticky;top:0;z-index:20;background:var(--night);color:var(--on-night);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.logo{font:700 19px 'Bricolage Grotesque',sans-serif;text-decoration:none;margin-right:auto}
+.logo span{color:var(--glow)}
+nav{display:flex;gap:20px}nav a{text-decoration:none;font-size:15px;opacity:.85}nav a:hover{opacity:1}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);border:0;border-radius:10px;padding:12px 20px;font:600 15px 'Instrument Sans',sans-serif;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+header .btn{background:var(--glow);color:#141B26;padding:9px 16px}
+@media(max-width:820px){nav{display:none}}
+.hero{background:var(--night);color:var(--on-night);padding:56px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,8vw,76px)}
+.hero p{color:#B8C4D8;max-width:46ch;margin:18px 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn{background:var(--glow);color:#141B26}.hero .btn.ghost{background:transparent;color:var(--on-night)}
+.scene{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;margin:0 auto;border-radius:24px;background:#0C121D;border:1px solid #27324A;overflow:hidden}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 18%,var(--lamp) 0,transparent 62%);opacity:.9;transition:background .2s}
+.pend{position:absolute;left:50%;top:0;width:2px;height:20%;background:#3A4660}
+.bulb{position:absolute;left:50%;top:18%;width:70px;height:70px;margin-left:-35px;border-radius:50%;background:var(--lamp);box-shadow:0 0 70px 24px var(--lamp)}
+.floor{position:absolute;left:12%;right:12%;bottom:12%;height:22%;border-radius:14px;background:var(--lamp);opacity:.18}
+.dial{margin-top:20px;max-width:420px;margin-inline:auto}
+.dial label{display:flex;justify-content:space-between;font-size:14px;color:#B8C4D8}
+.dial b{color:var(--on-night)}
+input[type=range]{width:100%;accent-color:var(--glow);height:32px}
+.dial small{display:block;color:#B8C4D8;min-height:44px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{border:1.5px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:8px 16px;font:500 14px 'Instrument Sans',sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{color:var(--mute);font-size:15px}
+.card a.lnk{font-weight:600;font-size:14px;color:var(--brass);text-decoration:none}
+.tag{font-size:13px;color:var(--mute);margin-bottom:6px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:24px}
+.rooms{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.rec dt{font-size:13px;color:var(--mute);margin-top:12px}.rec dd{margin:0;font-weight:500}
+.tool label{display:block;font-size:14px;color:var(--mute);margin:12px 0 4px}
+.tool input,.tool select,.enq input,.enq select,.enq textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:400 16px 'Instrument Sans',sans-serif}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.out{margin:18px 0 14px;padding:16px;border-radius:12px;background:var(--night);color:var(--on-night)}
+.out b{display:block;font:700 34px 'Bricolage Grotesque',sans-serif;color:var(--glow)}
+.out small{color:#B8C4D8}
+.note{font-size:13px;color:var(--mute)}
+.plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-bottom:28px}
+.plate{border-radius:12px;padding:22px 16px;text-align:center;font:700 22px 'Bricolage Grotesque',sans-serif;min-height:112px;display:flex;flex-direction:column;justify-content:center}
+.plate small{font:500 13px 'Instrument Sans',sans-serif;opacity:.8}
+.p-glass{background:#DCEBF2;color:#1E3A4A}.p-acr{background:#1B2234;color:#FFD08A;box-shadow:inset 0 0 40px rgba(255,184,92,.35)}.p-char{background:#33363B;color:#E7E7E7}.p-steel{background:linear-gradient(135deg,#C9CED6,#8E96A3);color:#1A1F29}
+details{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--mute)}
+.brandrow{display:flex;gap:8px 18px;flex-wrap:wrap;margin:0 0 28px;font:700 17px 'Bricolage Grotesque',sans-serif;color:var(--mute)}
+.visit{background:var(--night);color:var(--on-night)}.visit .lead,.visit .note{color:#B8C4D8}
+.visit .btn{background:var(--glow);color:#141B26}.visit .btn.ghost{background:transparent;color:var(--on-night)}
+.visit .enq input,.visit .enq select,.visit .enq textarea{background:#0C121D;color:var(--on-night);border-color:#27324A}
+.enq{display:grid;gap:12px}
+footer{padding:28px 0 90px;font-size:14px;color:var(--mute)}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#1FA855;color:#fff;border-radius:999px;padding:13px 20px;font-weight:600;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.hero p,.dial label,.dial small,.visit .lead,.visit .note{color:var(--mute)}.dial b{color:var(--on-night)}
+.scene{background:#2B2118;border-color:#5A4630}
+header{border-bottom:1px solid var(--line)}
+.out{background:#3A2E22;color:#FBF6EA}.out b{color:#F0B35A}.out small{color:#D9C9AC}
+.hero .btn,.visit .btn,header .btn{background:var(--glow);color:#fff}
+.hero .btn.ghost,.visit .btn.ghost{background:transparent;color:var(--on-night)}
+.visit .enq input,.visit .enq select,.visit .enq textarea{background:var(--surf);color:var(--ink);border-color:var(--line)}
+.ill{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:20px}.ill svg{width:100%;height:auto;display:block}
+.np{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 28px}.np figure{margin:0}.np svg{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}.np figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.fanwrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}@media(max-width:820px){.fanwrap{grid-template-columns:1fr}}
+.blades.on{animation:sp .9s linear infinite;transform-origin:150px 150px}@keyframes sp{to{transform:rotate(360deg)}}
+.facts{margin:14px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+nav{gap:14px}nav a{font-size:14px}
+.lay{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}@media(max-width:820px){.lay{grid-template-columns:1fr}}
+#lyCanvas{touch-action:none;cursor:crosshair;background:var(--bg);border-radius:10px;border:1px solid var(--line)}
+.row4{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:10px}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.btn.sm{padding:8px 14px;font-size:14px}
+.tips{margin:12px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.mini svg{width:100%;max-width:130px;height:auto;display:block;margin-bottom:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glow{transition:none}.blades.on{animation-duration:6s}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Aura <span>Lights</span></a>
+<nav><a href="#shop">Products</a><a href="#rooms">By room</a><a href="#layout">Layout planner</a><a href="#switches">Switchboards</a><a href="#fans">Fans</a><a href="#tools">Calculators</a><a href="#nameplates">Name plates</a><a href="#catalogues">Catalogues</a><a href="#visit">Visit</a></nav>
+<a class="btn" href="tel:+919619972658">Call now</a></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div><h1>Light that defines space.</h1>
+<p>Lighting, switches and fans for homes, offices, shops and restaurants. Visit our Manpada showroom to see finishes and light effects before you buy.</p>
+<div class="cta"><a class="btn" href="#rooms">Find lights for my room</a><a class="btn ghost" href="https://wa.me/919619972658?text=Hi%20Aura%20Lights%20Thane%2C%20I%27d%20like%20a%20lighting%20consultation." target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
+<div><div class="scene" id="scene" style="--lamp:#FFC27A"><div class="glow"></div><div class="pend"></div><div class="bulb"></div><div class="floor"></div></div>
+<div class="dial"><label for="kelvin"><span>Try the colour of light</span><b id="kval">3000K · Warm</b></label>
+<input id="kelvin" type="range" min="2700" max="6500" step="100" value="3000"><small id="ktxt"></small></div></div>
+</div></div>
+
+<section id="shop"><div class="wrap">
+<h2>What we help you choose</h2><p class="lead">Compare styles, specifications and brands in one showroom, from a single bedroom light to a full project.</p>
+<div class="chips" id="catChips"></div><div class="grid" id="catGrid"></div></div></section>
+
+<section id="rooms" style="padding-top:0"><div class="wrap">
+<h2>Lighting by room</h2><p class="lead">Pick a room to see what usually works there.</p>
+<div class="panel"><div class="rooms" id="roomBtns"></div><dl class="rec" id="roomRec"></dl><a class="btn" id="roomWa" href="#" target="_blank" rel="noopener">Ask Aura about this room</a></div></div></section>
+
+<section id="layout" style="padding-top:0"><div class="wrap"><h2>Lighting layout planner</h2><p class="lead">Enter your room size, then drop downlights or COB spotlights on the plan. Drag a light to move it and see how much floor each one covers.</p>
+<div class="lay"><div class="panel tool">
+<div class="row4"><div><label for="ly-l">Length (ft)</label><input id="ly-l" type="number" value="14" min="4"></div><div><label for="ly-w">Width (ft)</label><input id="ly-w" type="number" value="11" min="4"></div><div><label for="ly-h">Ceiling (ft)</label><input id="ly-h" type="number" value="10" min="7"></div></div>
+<div class="row2"><div><label for="ly-u">Room use</label><select id="ly-u"><option value="100">Bedroom, relaxed</option><option value="150" selected>Living, general</option><option value="300">Kitchen or study</option><option value="500">Retail, detailed task</option></select></div><div><label for="ly-p">Measure coverage at</label><select id="ly-p"><option value="0">Floor</option><option value="2.5" selected>Desk height (2.5 ft)</option></select></div></div>
+<p class="note" style="margin:14px 0 6px">Pick a fixture, then tap the plan to drop it. On a computer you can also drag a fixture onto the plan.</p>
+<div class="chips" id="lyTools"></div>
+<div class="ill" style="padding:10px"><svg id="lyCanvas" viewBox="0 0 560 380" role="img" aria-label="Room plan where lights can be placed and moved"></svg></div>
+<div class="btnrow"><button class="btn sm" type="button" id="lyAuto">Auto-place lights</button><button class="btn sm ghost" type="button" id="lyDel">Delete selected</button><button class="btn sm ghost" type="button" id="lyClr">Clear all</button></div></div>
+<div class="panel"><h3>Your layout</h3><dl class="rec" id="lyStats"></dl><div class="out"><small>Suggestion</small><b id="lyMsg" style="font-size:22px"></b><small id="lyMsgS"></small></div><p class="note" id="lyTip"></p><a class="btn" id="lyWa" href="#" target="_blank" rel="noopener">Send this layout to Aura</a>
+<h3 style="margin-top:22px">Placement guidance</h3><ul class="tips"><li>Layer light: general downlights, COB spots for accents, and task light where you work.</li><li>Keep downlights about half their spacing away from walls so edges are not dark.</li><li>Use narrow COB spots (24° to 36°) to highlight art, a TV wall or curtains, and keep them about 1.5 to 2 ft from the wall.</li><li>Avoid placing strong lights directly over the head of a bed or the screen of a TV to reduce glare.</li><li>Put different groups on separate switches or dimmers.</li></ul></div></div>
+<p class="note" style="margin-top:12px">Coverage shows the beam spread of each fixture at the chosen height. It is a planning guide, not a lighting simulation. Final selection should consider finishes, daylight and the actual fixture.</p></div></section>
+
+<section id="switches" style="padding-top:0"><div class="wrap"><h2>Switchboards that suit your walls</h2><p class="lead">Switches, sockets, dimmers and fan regulators on one plate. Pick a finish to preview it, then see the real ones in our showroom.</p>
+<div class="chips" id="finChips"></div>
+<div class="ill" id="swWrap" style="--pl:#F7F0E0;--ac:#8C5A17"><svg viewBox="0 0 740 220" role="img" aria-label="Illustration of modular switchboard plates with switches, sockets, a dimmer and a fan regulator"><defs>
+<symbol id="sw" viewBox="0 0 60 60"><rect x="8" y="6" width="44" height="48" rx="6" fill="var(--ac)" opacity=".18"/><rect x="12" y="10" width="36" height="40" rx="5" fill="var(--pl)" stroke="var(--ac)" stroke-opacity=".5"/><rect x="16" y="14" width="28" height="18" rx="3" fill="#fff" opacity=".35"/><circle cx="30" cy="42" r="2" fill="var(--ac)"/></symbol>
+<symbol id="sock" viewBox="0 0 60 60"><rect x="8" y="6" width="44" height="48" rx="6" fill="var(--pl)" stroke="var(--ac)" stroke-opacity=".5"/><circle cx="30" cy="30" r="19" fill="var(--ac)" opacity=".12"/><circle cx="23" cy="25" r="3.2" fill="#2b2118"/><circle cx="37" cy="25" r="3.2" fill="#2b2118"/><rect x="26.5" y="35" width="7" height="8" rx="3" fill="#2b2118"/></symbol>
+<symbol id="reg" viewBox="0 0 60 60"><circle cx="30" cy="30" r="21" fill="var(--pl)" stroke="var(--ac)" stroke-opacity=".6" stroke-width="2"/><circle cx="30" cy="30" r="13" fill="var(--ac)" opacity=".25"/><path d="M30 30V19" stroke="var(--ac)" stroke-width="3" stroke-linecap="round"/><g fill="var(--ac)"><circle cx="12" cy="14" r="1.5"/><circle cx="30" cy="6" r="1.5"/><circle cx="48" cy="14" r="1.5"/></g></symbol>
+<symbol id="dim" viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="var(--pl)" stroke="var(--ac)" stroke-opacity=".5"/><circle cx="30" cy="30" r="15" fill="var(--ac)" opacity=".85"/><circle cx="30" cy="30" r="9" fill="var(--pl)"/><circle cx="30" cy="19" r="1.8" fill="var(--pl)"/></symbol></defs>
+<g fill="var(--pl)" stroke="var(--ac)" stroke-opacity=".35" stroke-width="2"><rect x="6" y="6" width="400" height="208" rx="16"/><rect x="430" y="6" width="140" height="208" rx="16"/><rect x="594" y="6" width="140" height="208" rx="16"/></g>
+<use href="#sw" x="22" y="14" width="90" height="90"/><use href="#sw" x="117" y="14" width="90" height="90"/><use href="#sw" x="212" y="14" width="90" height="90"/><use href="#sw" x="307" y="14" width="90" height="90"/>
+<use href="#sw" x="22" y="112" width="90" height="90"/><use href="#sock" x="117" y="112" width="90" height="90"/><use href="#sock" x="212" y="112" width="90" height="90"/><use href="#reg" x="307" y="112" width="90" height="90"/>
+<use href="#sw" x="455" y="14" width="90" height="90"/><use href="#sock" x="455" y="112" width="90" height="90"/>
+<use href="#dim" x="619" y="14" width="90" height="90"/><use href="#reg" x="619" y="112" width="90" height="90"/></svg></div>
+<p class="note" style="margin-top:12px">Illustration for finish preview. Plate sizes, modules and brands vary. Ask Aura for matching options from GM, Goldmedal, Legrand, Norysis and Kolors.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://wa.me/919619972658?text=Hi%20Aura%20Lights%20Thane%2C%20I%27d%20like%20help%20choosing%20switches%20for%20my%20switchboards.">Get help with switchboards</a></div></section>
+
+<section id="fans" style="padding-top:0"><div class="wrap"><h2>ABS ceiling fans</h2><p class="lead">Choose a blade colour, then spin the fan to see how it looks in motion.</p>
+<div class="chips" id="fanChips"></div>
+<div class="ill fanwrap" id="fanWrap" style="--blade:#F3ECDD;--ac:#8C5A17">
+<svg viewBox="0 0 300 300" role="img" aria-label="Top view of a three blade ABS ceiling fan"><circle cx="150" cy="150" r="142" fill="var(--ac)" opacity=".07"/><g class="blades" id="fanSpin"><g><rect x="146" y="118" width="8" height="34" fill="#8A7A64"/><ellipse cx="150" cy="68" rx="27" ry="58" fill="var(--blade)" stroke="#000" stroke-opacity=".2"/></g><g transform="rotate(120 150 150)"><rect x="146" y="118" width="8" height="34" fill="#8A7A64"/><ellipse cx="150" cy="68" rx="27" ry="58" fill="var(--blade)" stroke="#000" stroke-opacity=".2"/></g><g transform="rotate(240 150 150)"><rect x="146" y="118" width="8" height="34" fill="#8A7A64"/><ellipse cx="150" cy="68" rx="27" ry="58" fill="var(--blade)" stroke="#000" stroke-opacity=".2"/></g></g><circle cx="150" cy="150" r="30" fill="#D8C7A6" stroke="#000" stroke-opacity=".2"/><circle cx="150" cy="150" r="17" fill="#BBA67E"/></svg>
+<div><svg viewBox="0 0 300 190" role="img" aria-label="Side view of a ceiling fan with airflow"><rect x="132" y="8" width="36" height="14" rx="6" fill="#BBA67E"/><rect x="147" y="22" width="6" height="46" fill="#8A7A64"/><rect x="118" y="68" width="64" height="34" rx="14" fill="#D8C7A6" stroke="#000" stroke-opacity=".2"/><ellipse cx="50" cy="106" rx="62" ry="6" fill="var(--blade)" stroke="#000" stroke-opacity=".2" transform="rotate(-2 50 106)"/><ellipse cx="250" cy="106" rx="62" ry="6" fill="var(--blade)" stroke="#000" stroke-opacity=".2" transform="rotate(2 250 106)"/><path d="M70 128q10 20 0 44M150 114q10 26 0 62M230 128q10 20 0 44" stroke="var(--ac)" opacity=".45" fill="none" stroke-width="2" stroke-dasharray="4 5"/></svg>
+<button class="btn" type="button" id="fanBtn" style="margin-top:14px">Spin the fan</button>
+<ul class="facts"><li>ABS blades are light, don’t rust and wipe clean easily.</li><li>Available in several colours to match your ceiling and walls.</li><li>Ask Aura for sizes, BLDC options and brands in stock.</li></ul></div></div>
+<a class="btn" style="margin-top:18px" target="_blank" rel="noopener" href="https://wa.me/919619972658?text=Hi%20Aura%20Lights%20Thane%2C%20please%20share%20ABS%20ceiling%20fan%20options.">Ask about ABS fans</a>
+<div class="split" style="margin-top:28px"><div class="panel tool"><h3>Fan size calculator</h3><p class="note">A typical sizing guide for ceiling, wall and exhaust fans.</p>
+<label for="ft">Fan type</label><select id="ft"><option>Ceiling fan</option><option>Wall fan</option><option>Exhaust fan</option></select>
+<div class="row2"><div><label for="fl">Length (ft)</label><input id="fl" type="number" value="14" min="1"></div><div><label for="fw">Width (ft)</label><input id="fw" type="number" value="12" min="1"></div></div>
+<div class="row2"><div><label for="fh">Ceiling height (ft)</label><input id="fh" type="number" value="10" min="6"></div><div><label for="fr">Room (exhaust only)</label><select id="fr"><option value="8">Bathroom</option><option value="15">Kitchen</option><option value="10">Utility or laundry</option></select></div></div>
+<div class="out"><small>Recommended</small><b id="fbig" style="font-size:26px"></b><small id="fnote"></small></div><a class="btn" id="fwa" href="#" target="_blank" rel="noopener">Send this to Aura</a></div>
+<div class="grid" style="align-content:start"><div class="card mini"><svg viewBox="0 0 120 120" role="img" aria-label="Wall fan"><circle cx="60" cy="54" r="44" fill="none" stroke="#8C5A17" stroke-opacity=".6" stroke-width="2"/><circle cx="60" cy="54" r="30" fill="none" stroke="#8C5A17" stroke-opacity=".35"/><g fill="#F3ECDD" stroke="#8C5A17" stroke-opacity=".5"><ellipse cx="60" cy="36" rx="9" ry="17"/><ellipse cx="60" cy="36" rx="9" ry="17" transform="rotate(120 60 54)"/><ellipse cx="60" cy="36" rx="9" ry="17" transform="rotate(240 60 54)"/></g><circle cx="60" cy="54" r="6" fill="#BBA67E"/><rect x="56" y="98" width="8" height="12" fill="#8A7A64"/><rect x="40" y="108" width="40" height="6" rx="3" fill="#BBA67E"/></svg><h3>Wall fans</h3><p>Oscillating fans that mount on the wall and save floor and ceiling space. Common sizes are 300, 400 and 450 mm.</p></div>
+<div class="card mini"><svg viewBox="0 0 120 120" role="img" aria-label="Exhaust fan"><rect x="12" y="12" width="96" height="96" rx="10" fill="#F3ECDD" stroke="#8C5A17" stroke-opacity=".5"/><circle cx="60" cy="60" r="38" fill="#E7D8BC" stroke="#8C5A17" stroke-opacity=".5"/><g fill="#fff" stroke="#8C5A17" stroke-opacity=".5"><ellipse cx="60" cy="41" rx="8" ry="18"/><ellipse cx="60" cy="41" rx="8" ry="18" transform="rotate(90 60 60)"/><ellipse cx="60" cy="41" rx="8" ry="18" transform="rotate(180 60 60)"/><ellipse cx="60" cy="41" rx="8" ry="18" transform="rotate(270 60 60)"/></g><circle cx="60" cy="60" r="7" fill="#BBA67E"/></svg><h3>Exhaust fans</h3><p>Remove steam, smoke and odour from kitchens, bathrooms and utility areas. Size depends on room volume.</p></div></div></div></div></section>
+
+<section id="tools" style="padding-top:0"><div class="wrap"><div class="split">
+<div class="panel tool"><h3>Room lighting planner</h3><p class="note">A starting estimate of total light for general lighting.</p>
+<div class="row2"><div><label for="rl">Length (ft)</label><input id="rl" type="number" value="15" min="1"></div><div><label for="rw">Width (ft)</label><input id="rw" type="number" value="12" min="1"></div></div>
+<label for="ru">Room use</label><select id="ru"><option value="100">Bedroom, relaxed</option><option value="150" selected>Living, general</option><option value="300">Kitchen or study</option><option value="500">Retail, detailed task</option></select>
+<label for="rh">Ceiling height</label><select id="rh"><option value="0.9">8 ft</option><option value="1" selected>10 ft</option><option value="1.15">12 ft or more</option></select>
+<div class="out"><small>Estimated total light</small><b id="lm">0 lm</b><small id="lmn"></small></div>
+<a class="btn" id="lmWa" href="#" target="_blank" rel="noopener">Send this to Aura</a></div>
+<div class="panel tool" id="nameplates"><h3>Name plate estimate</h3><p class="note">Custom door and house name plates.</p>
+<div class="row2"><div><label for="nw">Width (in)</label><input id="nw" type="number" value="12" min="1"></div><div><label for="nh">Height (in)</label><input id="nh" type="number" value="8" min="1"></div></div>
+<div class="row2"><div><label for="nm">Material</label><select id="nm"><option value="25,23">Glass</option><option value="25,23" selected>Acrylic</option><option value="30,28">Charcoal</option><option value="70,68">Stainless steel</option></select></div>
+<div><label for="nl">Lighting</label><select id="nl"><option value="0" selected>With light</option><option value="1">Without light</option></select></div></div>
+<label for="nq">Quantity</label><input id="nq" type="number" value="1" min="1">
+<div class="out"><small>Estimated price</small><b id="np">₹0</b></div>
+<a class="btn" id="npWa" href="#" target="_blank" rel="noopener">Send this to Aura</a>
+<p class="note" style="margin-top:12px">Indicative only, based on area. Final price depends on design, lettering, mounting and installation.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Name plates, beautifully lit</h2><p class="lead">Glass, acrylic, charcoal and stainless steel, with or without LED backlighting.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="gl" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D5D8DD"/><stop offset=".5" stop-color="#9EA5B0"/><stop offset="1" stop-color="#C7CBD2"/></linearGradient><pattern id="tx" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fff" opacity=".08"/><circle cx="4.5" cy="4.5" r="1" fill="#000" opacity=".2"/></pattern></defs></svg>
+<div class="np">
+<figure><svg viewBox="0 0 240 140" role="img" aria-label="Frosted glass name plate"><rect width="240" height="140" fill="#E4D4B8"/><rect x="24" y="26" width="192" height="88" rx="6" fill="#fff" fill-opacity=".55" stroke="#fff" stroke-width="2"/><g fill="#9A8668"><circle cx="32" cy="34" r="3.5"/><circle cx="208" cy="34" r="3.5"/><circle cx="32" cy="106" r="3.5"/><circle cx="208" cy="106" r="3.5"/></g><g text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="700" fill="#5A4A36"><text x="120" y="72" font-size="30" fill-opacity=".85">Sharma</text><text x="120" y="94" font-size="12" fill-opacity=".7">Flat 1402</text></g></svg><figcaption>Glass, clear or frosted, etched or printed</figcaption></figure>
+<figure><svg viewBox="0 0 240 140" role="img" aria-label="Backlit acrylic name plate"><rect width="240" height="140" fill="#2B2118"/><rect x="24" y="26" width="192" height="88" rx="6" fill="#3A2D22"/><g text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="700" fill="#FFD08A" filter="url(#gl)"><text x="120" y="72" font-size="30">The Patils</text><text x="120" y="94" font-size="12">Backlit LED</text></g></svg><figcaption>Acrylic letters with warm LED backlighting</figcaption></figure>
+<figure><svg viewBox="0 0 240 140" role="img" aria-label="Charcoal name plate with raised letters"><rect width="240" height="140" fill="#E4D4B8"/><rect x="24" y="26" width="192" height="88" rx="6" fill="#3A3A3C"/><rect x="24" y="26" width="192" height="88" rx="6" fill="url(#tx)"/><g text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="700"><text x="121.5" y="73.5" font-size="28" fill="#111">Iyer Niwas</text><text x="120" y="72" font-size="28" fill="#EDE6D6">Iyer Niwas</text><text x="120" y="94" font-size="12" fill="#EDE6D6" fill-opacity=".7">Est. 2026</text></g></svg><figcaption>Textured charcoal with raised lettering</figcaption></figure>
+<figure><svg viewBox="0 0 240 140" role="img" aria-label="Brushed stainless steel name plate"><rect width="240" height="140" fill="#E4D4B8"/><rect x="24" y="26" width="192" height="88" rx="6" fill="url(#st)"/><g text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="700"><text x="119" y="71" font-size="30" fill="#fff" fill-opacity=".6">Desai Villa</text><text x="120" y="72" font-size="30" fill="#2C2F36">Desai Villa</text><text x="120" y="94" font-size="12" fill="#2C2F36" fill-opacity=".75">Villa 07</text></g></svg><figcaption>Brushed stainless steel, weatherproof finish</figcaption></figure>
+</div></div></section>
+
+<section id="catalogues" style="padding-top:0"><div class="wrap">
+<h2>Brand catalogues</h2><p class="lead">Open the official catalogue where the brand publishes one, or ask Aura to send the latest brochure.</p>
+<div class="brandrow">Lafit · Changi · Hybec · Philips · Crompton · Star Eagle · Anavi · Halonix · Havells · Seron · GM · Goldmedal · Kolors · Legrand · Norysis · Atomberg · Orient</div>
+<div class="chips" id="brChips"></div><div class="grid" id="brGrid"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Buy the right light, not just a bright one</h2><p class="lead">Six rules to check before you choose a fixture.</p>
+<details><summary>Colour temperature</summary><p>2700K to 3000K feels warm and relaxing. 4000K is balanced. 6500K is cooler and suits tasks. Try the dial at the top of this page.</p></details>
+<details><summary>Lumens, not watts</summary><p>More lumens means more light. The right amount depends on room size, ceiling height and use. The planner above gives a starting point.</p></details>
+<details><summary>Beam angle</summary><p>Narrow beams create focus, medium beams suit accents, and wide beams spread light softly across a room.</p></details>
+<details><summary>CRI</summary><p>Look for higher CRI in homes and retail so fabrics, food, finishes and skin tones look natural.</p></details>
+<details><summary>Layer your lighting</summary><p>Combine ambient, task and accent light instead of relying on one ceiling fixture.</p></details>
+<details><summary>Avoid glare</summary><p>Use suitable beam angles, recess fixtures where possible, keep strong lights out of the eye-line and use diffused sources where needed.</p></details>
+</div></section>
+
+<section id="visit" class="visit"><div class="wrap"><div class="split">
+<div><h2>Let’s light your space</h2><p class="lead">Tell us what you are working on and we will guide you to the right products and brands. Please call ahead to confirm showroom timings.</p>
+<p><b>Aura Hardware and Lights</b><br>Trimurti Niwas, Near Hanuman Temple<br>Manpada, Ghodbunder Road<br>Thane West 400607</p>
+<div class="cta"><a class="btn" href="tel:+919619972658">+91 96199 72658</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=AURA%20HARDWARE%20AND%20LIGHTS%2C%20Trimurti%20Niwas%2C%20Manpada%2C%20Ghodbunder%20Road%2C%20Thane%20West%20400607" target="_blank" rel="noopener">Open in Google Maps</a></div></div>
+<div class="enq"><input id="en" placeholder="Your name" aria-label="Your name"><input id="ep" placeholder="Phone" inputmode="tel" aria-label="Phone">
+<select id="et" aria-label="What do you need"><option>Home lighting</option><option>Architectural or project lighting</option><option>Decorative lights</option><option>Switches</option><option>Fans</option><option>Name plate designs</option><option>Catalogue or price enquiry</option></select>
+<textarea id="em" rows="3" placeholder="Tell us about your space" aria-label="Message"></textarea>
+<button class="btn" id="send" type="button">Send on WhatsApp</button></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© Aura Hardware & Lights, Thane West. All rights reserved.</div></footer>
+<a class="wa" href="https://wa.me/919619972658?text=Hi%20Aura%20Lights%20Thane%2C%20I%27d%20like%20help%20with%20lighting." target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const PH='919619972658',wa=t=>'https://wa.me/'+PH+'?text='+encodeURIComponent(t),$=id=>document.getElementById(id);
+/* colour temperature dial */
+const lerp=(a,b,t)=>Math.round(a+(b-a)*t),mix=t=>{const A=[255,176,90],B=[214,230,255];return 'rgb('+A.map((v,i)=>lerp(v,B[i],t)).join(',')+')'};
+const ktxt=k=>k<=3000?'Warm and relaxing. Good for bedrooms and living rooms.':k<=4200?'Balanced and natural. Works in kitchens, bathrooms and passages.':k<=5200?'Crisp and neutral. Good for studies and offices.':'Cool and task-focused. Suits workshops and utility areas.';
+const kn=k=>k<=3000?'Warm':k<=4200?'Neutral':k<=5200?'Cool white':'Daylight';
+function dial(){const k=+$('kelvin').value;$('scene').style.setProperty('--lamp',mix((k-2700)/3800));$('kval').textContent=k+'K · '+kn(k);$('ktxt').textContent=ktxt(k)}
+$('kelvin').addEventListener('input',dial);dial();
+/* categories */
+const CATS=[['Lighting','Downlights, spotlights, profiles, outdoor and everyday LED lighting.'],['Architectural','Linear systems, track lights and beam control for layered, modern spaces.'],['Decorative','Pendants, wall lights and statement pieces that add warmth.'],['Switches','Modular switches and accessories to match your interiors.'],['Fans','BLDC, decorative, smart and everyday ceiling fans.'],['Project support','Product selection for architects, designers, contractors and homeowners.']];
+function chips(box,items,fn){box.innerHTML='';items.forEach((n,i)=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=n;b.setAttribute('aria-pressed',i==0);b.onclick=()=>{[...box.children].forEach(c=>c.setAttribute('aria-pressed',c==b));fn(n)};box.appendChild(b)})}
+function cats(f){$('catGrid').innerHTML=CATS.filter(c=>f=='All'||c[0]==f).map(c=>`<div class="card"><h3>${c[0]}</h3><p>${c[1]}</p><a class="lnk" target="_blank" rel="noopener" href="${wa('Hi Aura Lights Thane, I\'m looking for '+c[0].toLowerCase()+' options.')}">Ask about ${c[0].toLowerCase()}</a></div>`).join('')}
+chips($('catChips'),['All',...CATS.map(c=>c[0])],cats);cats('All');
+/* rooms */
+const ROOMS={'Living room':['2700K–3000K','Cove or profile lights for base glow, downlights, one decorative pendant, wall lights for accents','Dimmable circuits let the room shift from evening to movie mode.'],'Bedroom':['2700K','Soft cove, bedside wall lights, low-glare downlights','Keep lights out of the eye-line from the bed.'],'Kitchen':['3500K–4000K','Under-cabinet strip lights plus ceiling downlights','Task light on counters matters more than a bright ceiling.'],'Study or office':['4000K','Balanced panels or downlights plus a desk lamp','Choose diffused, low-glare fixtures.'],'Bathroom':['3000K–4000K','Mirror lights, IP-rated downlights','Look for good CRI at the mirror.'],'Retail':['3000K–4000K, high CRI','Track lights and spotlights with narrow beams','High CRI makes products and colours look true.'],'Outdoor':['3000K','Bollards, wall lights, spike lights','Check IP rating for rain and dust.']};
+const rb=Object.keys(ROOMS);
+function room(n){const r=ROOMS[n];$('roomRec').innerHTML=`<dt>Colour temperature</dt><dd>${r[0]}</dd><dt>Fixtures to look at</dt><dd>${r[1]}</dd><dt>Tip</dt><dd>${r[2]}</dd>`;$('roomWa').href=wa('Hi Aura Lights Thane, please help me choose lights for my '+n.toLowerCase()+'.')}
+chips($('roomBtns'),rb,room);room(rb[0]);
+/* planner */
+function plan(){const l=+$('rl').value||0,w=+$('rw').value||0,lux=+$('ru').value,h=+$('rh').value,m2=l*w*0.0929,lm=Math.round(m2*lux*h/100)*100;
+$('lm').textContent=lm.toLocaleString('en-IN')+' lm';$('lmn').textContent=l+' × '+w+' ft ('+m2.toFixed(1)+' m²) at '+lux+' lux. A starting point only.';
+$('lmWa').href=wa('Hi Aura Lights Thane, my room is '+l+' x '+w+' ft and needs about '+lm+' lumens. Please help me select fixtures.')}
+['rl','rw','ru','rh'].forEach(i=>$(i).addEventListener('input',plan));plan();
+/* name plate */
+function np(){const w=+$('nw').value||0,h=+$('nh').value||0,q=Math.max(1,+$('nq').value||1),r=$('nm').value.split(',').map(Number)[+$('nl').value],p=w*h*r*q,m=$('nm').selectedOptions[0].text,li=$('nl').selectedOptions[0].text.toLowerCase();
+$('np').textContent='₹'+p.toLocaleString('en-IN');$('npWa').href=wa('Hi Aura Lights Thane, I\'d like a name plate: '+w+' x '+h+' in, '+m+', '+li+', qty '+q+'. Estimate ₹'+p.toLocaleString('en-IN')+'.')}
+['nw','nh','nm','nl','nq'].forEach(i=>$(i).addEventListener('input',np));np();
+/* catalogues */
+const B=[['Lafit','Lighting','Architectural and decorative lighting.','https://lafitlighting.com/pages/downloads'],['Changi','Lighting','Indoor, outdoor and decorative lighting.','https://www.changilighting.com/catalogues'],['Hybec','Lighting','Residential and project lighting.','https://auralightthane.netlify.app/brochures/hybec.pdf'],['Philips','Lighting','Indoor, outdoor and professional lighting.','https://www.lighting.philips.co.in/'],['Crompton','Lighting','Lighting products and guides.','https://www.crompton.co.in/pages/product-guide'],['Star Eagle','Lighting','Indoor and outdoor lighting.','https://stareagleledlights.com/blog/our-brochure/'],['Anavi','Lighting','Decorative and project lighting.',''],['Halonix','Lighting','LED lighting for everyday use.',''],['Havells','Lighting','Residential and professional lighting.','https://havellslighting.com/catalogs/'],['Seron','Lighting','Decorative and architectural lighting.','https://seronlights.in/assets/seron-catalogue.pdf'],['GM','Switches','Modular switches and accessories.','https://gmmodular.com/catalogues'],['Goldmedal','Switches','Modular switches and accessories.','https://www.goldmedalindia.com/'],['Kolors','Switches','Switches and accessories.',''],['Legrand','Switches','Premium switches and accessories.','https://www.legrand.co.in/switches-accessories/catalogue'],['Norysis','Switches','Switches and electrical accessories.','https://www.norisys.com/assets/img/allin/catalogue-pdf/Norisys-TG9Series-Product-Catalogue.pdf'],['Atomberg','Fans','Smart, energy-efficient BLDC fans.','https://atomberg.com/collections/atomberg-ceiling-fans'],['Crompton','Fans','Ceiling and air-movement fans.','https://www.crompton.co.in/'],['Havells','Fans','Ceiling fans and air movement.','https://havells.com/'],['Orient','Fans','Ceiling, BLDC and decorative fans.','https://orientelectric.com/pages/product-catalogue']];
+function br(f){$('brGrid').innerHTML=B.filter(b=>f=='All'||b[1]==f).map(b=>`<div class="card"><div class="tag">${b[1]}</div><h3>${b[0]}</h3><p>${b[2]}</p>${b[3]?`<a class="lnk" target="_blank" rel="noopener" href="${b[3]}">Open catalogue</a> · `:''}<a class="lnk" target="_blank" rel="noopener" href="${wa('Please share the '+b[0]+' '+b[1].toLowerCase()+' catalogue available at Aura Lights.')}">Request PDF</a></div>`).join('')}
+chips($('brChips'),['All','Lighting','Switches','Fans'],br);br('All');
+/* switchboard finishes */
+const FIN={'Ivory':['#F7F0E0','#8C5A17'],'Champagne':['#E6D0A1','#6B4A12'],'Walnut':['#6B4A2F','#F0D9A8'],'Charcoal':['#3C3A38','#E0B25A'],'Glass white':['#FDFCF8','#B9A27A']};
+chips($('finChips'),Object.keys(FIN),n=>{const w=$('swWrap');w.style.setProperty('--pl',FIN[n][0]);w.style.setProperty('--ac',FIN[n][1])});
+/* fans */
+const FC={'Ivory':'#F3ECDD','Walnut':'#6B4A2F','White':'#FFFFFF','Charcoal':'#3A3A3C','Gold':'#C9A24E'};
+chips($('fanChips'),Object.keys(FC),n=>$('fanWrap').style.setProperty('--blade',FC[n]));
+$('fanBtn').onclick=()=>{const on=$('fanSpin').classList.toggle('on');$('fanBtn').textContent=on?'Stop the fan':'Spin the fan'};
+/* fan size calculator */
+function fan(){const t=$('ft').value,l=+$('fl').value||0,w=+$('fw').value||0,h=+$('fh').value||0,a=l*w;let big,note;
+if(t=='Ceiling fan'){const s=a<=80?900:a<=150?1050:a<=225?1200:a<=400?1400:1200,q=a>400?Math.ceil(a/225):1;big=q+' × '+s+' mm ('+Math.round(s/25.4)+' in)';note=a+' sq ft room. '+(h<9?'Low ceiling: choose a close-mount fan.':h>11?'High ceiling: use a longer downrod.':'A standard downrod works.')}
+else if(t=='Wall fan'){const s=a<=100?300:a<=200?400:450,q=a>300?2:1;big=q+' × '+s+' mm ('+Math.round(s/25.4)+' in)';note=a+' sq ft room. Mount at or above 7 ft, pointing at the seating area.'}
+else{const ach=+$('fr').value,cfm=Math.ceil(a*h*ach/60/10)*10,q=cfm>600?Math.ceil(cfm/600):1,c1=cfm/q,s=c1<=150?150:c1<=250?200:c1<=400?250:300;big=q+' × '+s+' mm ('+Math.round(s/25.4)+' in)';note='Needs about '+cfm+' CFM ('+Math.round(cfm*1.699)+' m³/h) at '+ach+' air changes per hour. Check the CFM on the fan you choose.'}
+$('fbig').textContent=big;$('fnote').textContent=note;$('fwa').href=wa('Hi Aura Lights Thane, I need a '+t.toLowerCase()+' for a room of '+l+' x '+w+' ft, ceiling '+h+' ft. Suggested: '+big+'.')}
+['ft','fl','fw','fh','fr'].forEach(i=>$(i).addEventListener('input',fan));fan();
+/* lighting layout planner */
+const LP=[['Downlight 12W · 90°',90,1000],['COB spot 12W · 60°',60,900],['COB spot 12W · 36°',36,900],['COB spot 12W · 24°',24,900]];
+let LL=[],tool=0,sel=-1,drag=-1,LS=30;
+const lv=()=>({L:Math.max(4,+$('ly-l').value||12),W:Math.max(4,+$('ly-w').value||10),H:+$('ly-h').value||10,lux:+$('ly-u').value,pl:+$('ly-p').value});
+const rad=(t,v)=>Math.max(v.H-v.pl,1)*Math.tan(LP[t][1]*Math.PI/360);
+function lay(){const v=lv(),S=LS=Math.min(560/v.L,380/v.W),a=v.L*v.W,need=Math.round(a*.0929*v.lux/100)*100;
+LL.forEach(l=>{l.x=Math.min(Math.max(l.x,0),v.L);l.y=Math.min(Math.max(l.y,0),v.W)});
+let cov=0,tot=0;for(let x=.25;x<v.L;x+=.5)for(let y=.25;y<v.W;y+=.5){tot++;if(LL.some(l=>(x-l.x)**2+(y-l.y)**2<=rad(l.t,v)**2))cov++}
+const pct=tot?Math.round(cov/tot*100):0,n=LL.length,placed=LL.reduce((s,l)=>s+LP[l.t][2],0);
+let g='';for(let i=1;i<v.L;i++)g+=`<line x1='${i*S}' y1='0' x2='${i*S}' y2='${v.W*S}'/>`;for(let j=1;j<v.W;j++)g+=`<line x1='0' y1='${j*S}' x2='${v.L*S}' y2='${j*S}'/>`;
+$('lyCanvas').setAttribute('viewBox','0 0 '+v.L*S+' '+v.W*S);
+$('lyCanvas').innerHTML=`<defs><clipPath id='lyc'><rect width='${v.L*S}' height='${v.W*S}'/></clipPath></defs><g stroke='var(--line)' stroke-width='1' opacity='.6'>${g}</g><rect width='${v.L*S}' height='${v.W*S}' fill='none' stroke='var(--ink)' stroke-width='3'/>`+LL.map(l=>`<circle cx='${l.x*S}' cy='${l.y*S}' r='${rad(l.t,v)*S}' fill='#E0A04A' fill-opacity='.22' stroke='#A8651C' stroke-opacity='.55' clip-path='url(#lyc)'/>`).join('')+LL.map((l,i)=>`<g data-i='${i}' style='cursor:grab'><circle cx='${l.x*S}' cy='${l.y*S}' r='13' fill='transparent'/><circle cx='${l.x*S}' cy='${l.y*S}' r='${l.t?7:9}' fill='${i==sel?'#A8651C':l.t?'#7A4A12':'#3A2E22'}' stroke='#fff' stroke-width='2'/><circle cx='${l.x*S}' cy='${l.y*S}' r='2.5' fill='#FFD08A'/></g>`).join('');
+$('lyStats').innerHTML=`<dt>Room area</dt><dd>${a} sq ft (${(a*.0929).toFixed(1)} m²)</dd><dt>Lights placed</dt><dd>${n}</dd><dt>Floor covered by beams</dt><dd>${pct}%</dd><dt>Light output</dt><dd>${placed.toLocaleString('en-IN')} lm of about ${need.toLocaleString('en-IN')} lm needed</dd>`;
+const avg=n?placed/n:LP[tool][2],low=placed<need*.85,high=placed>need*1.4,gap=pct<85;let m,s;
+if(!n){m='Drop a light on the plan';s='Choose a fixture, then tap the plan, or use Auto-place.'}
+else if(low){m='Add about '+Math.max(1,Math.ceil((need-placed)/avg))+' more';s=gap?'The room needs more light and some areas are outside every beam. Add lights near the dark corners.':'Coverage is good but the room needs more brightness.'}
+else if(gap){m='Move or add a light';s='Brightness is enough, but '+(100-pct)+'% of the floor is outside any beam. Spread lights out or add one near the gaps.'}
+else if(high){const r=Math.floor((placed-need)/avg);m=r?'Remove about '+r:'Slightly bright';s='You have more light than needed. Fewer lights, or a dimmer, would save power and cut glare.'}
+else{m='Looks balanced';s='Brightness and coverage are in a good range for this room.'}
+$('lyMsg').textContent=m;$('lyMsgS').textContent=s;
+const r=rad(tool,v);$('lyTip').textContent='For '+LP[tool][0]+' at this ceiling height: space lights about '+(r*1.2).toFixed(1)+' ft apart and about '+(r*.6).toFixed(1)+' ft from walls.';
+const cnt=LP.map((p,i)=>[p[0],LL.filter(l=>l.t==i).length]).filter(c=>c[1]).map(c=>c[1]+' x '+c[0]).join(', ')||'no lights yet';
+$('lyWa').href=wa('Hi Aura Lights Thane, my room is '+v.L+' x '+v.W+' ft, ceiling '+v.H+' ft. My layout: '+cnt+'. Coverage '+pct+'%. Please review and suggest fixtures.')}
+const lpt=e=>{const s=$('lyCanvas'),p=s.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const q=p.matrixTransform(s.getScreenCTM().inverse());return{x:q.x/LS,y:q.y/LS}};
+$('lyCanvas').addEventListener('pointerdown',e=>{const g=e.target.closest('[data-i]');if(g)sel=drag=+g.dataset.i;else{const p=lpt(e);LL.push({x:p.x,y:p.y,t:tool});sel=drag=LL.length-1}e.currentTarget.setPointerCapture(e.pointerId);lay()});
+$('lyCanvas').addEventListener('pointermove',e=>{if(drag<0||!LL[drag])return;const p=lpt(e);LL[drag].x=p.x;LL[drag].y=p.y;lay()});
+['pointerup','pointercancel'].forEach(k=>$('lyCanvas').addEventListener(k,()=>{drag=-1}));
+$('lyCanvas').addEventListener('dragover',e=>e.preventDefault());
+$('lyCanvas').addEventListener('drop',e=>{e.preventDefault();const i=parseInt(e.dataTransfer.getData('text/plain'));const p=lpt(e);LL.push({x:p.x,y:p.y,t:isNaN(i)?tool:i});sel=LL.length-1;lay()});
+chips($('lyTools'),LP.map(p=>p[0]),n=>{tool=LP.findIndex(p=>p[0]==n);lay()});
+[...$('lyTools').children].forEach((b,i)=>{b.draggable=true;b.ondragstart=e=>e.dataTransfer.setData('text/plain',i)});
+function auto(){const v=lv(),r=rad(tool,v),a=v.L*v.W,need=a*.0929*v.lux,n=Math.min(48,Math.max(Math.ceil(need/LP[tool][2]),Math.ceil(a/(2*r*r)),1)),c=Math.ceil(Math.sqrt(n*v.L/v.W)),rw=Math.ceil(n/c);LL=[];for(let j=0;j<rw;j++)for(let i=0;i<c;i++)if(LL.length<n)LL.push({x:(i+.5)*v.L/c,y:(j+.5)*v.W/rw,t:tool});sel=-1;lay()}
+$('lyAuto').onclick=auto;$('lyClr').onclick=()=>{LL=[];sel=-1;lay()};$('lyDel').onclick=()=>{if(sel>=0){LL.splice(sel,1);sel=-1;lay()}};
+['ly-l','ly-w','ly-h','ly-u','ly-p'].forEach(i=>$(i).addEventListener('input',lay));auto();
+/* enquiry */
+$('send').onclick=()=>{const n=$('en').value.trim(),p=$('ep').value.trim(),t=$('et').value,m=$('em').value.trim();
+window.open(wa('Hi Aura Lights Thane, I\'m '+(n||'a customer')+(p?' ('+p+')':'')+'. I need help with: '+t+'.'+(m?' '+m:'')),'_blank','noopener')};
+</script>
+</body>
+</html>
